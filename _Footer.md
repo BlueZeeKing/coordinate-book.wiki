@@ -1,0 +1,5 @@
+![Mod loader: Fabric](https://img.shields.io/badge/mod%20loader-fabric-d64541)
+![Fabric API](https://img.shields.io/badge/Fabric_API-required-informational)
+![Client](https://img.shields.io/badge/environment-client-1976d2)
+![Available For](https://img.shields.io/badge/dynamic/json?label=Available%20For&color=e64626&query=gameVersion&url=https://api.blueish.dev/api/curseforge/615070)
+ ![Downloads](https://img.shields.io/badge/dynamic/json?label=Downloads&color=e64626&query=downloads&url=https://api.blueish.dev/api/curseforge/615070)
