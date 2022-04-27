@@ -9,6 +9,3 @@ The main screen includes a list of all saved coordinates. If you hover over one 
 ### Delete Confirm Screen
 ![2022-04-18_21 43 32](https://user-images.githubusercontent.com/52867955/163903751-25c23ae0-4509-4aeb-a62c-3819597379ce.png)
 
-### Create Screen
-![2022-04-18_21 44 05](https://user-images.githubusercontent.com/52867955/163903761-943ab698-2cdf-4e3f-88ae-b3386954912b.png)
-
