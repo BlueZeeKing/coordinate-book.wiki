@@ -1,4 +1,4 @@
-The main screen includes a list of all saved coordinates. If you hover over one of the names the saved coordinates show up. Next to the names is a gray letter. This stands for the dimension in which the coordinate was saved. Currently, the letter is defined in the lang file but I plan to switch that. 
+The main screen includes a list of all saved coordinates. If you hover over one of the names the saved coordinates show up. Next to the names is a gray letter. This stands for the dimension in which the coordinate was saved. The letter is based on the first letter of the dimension excluding the `minecraft:` part and `the_` if the name has it. 
 
 ### Main List
 ![Main List](https://user-images.githubusercontent.com/52867955/163903652-114cdd1a-31a2-4914-a15b-163ef6590a34.png)
