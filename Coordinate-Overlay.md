@@ -1,1 +1,1 @@
-An overlay is automatically enabled when this mod is installed. It shows the most recent coordinates open. Its position can be switched to any corner by going into the config.
+An overlay is automatically enabled when this mod is installed. It shows the most recent coordinates open. Its position can be switched to any corner by going into the config. It can also be disabled in the config.
