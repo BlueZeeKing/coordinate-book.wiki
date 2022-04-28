@@ -1,4 +1,6 @@
-# Coordinate Book
+# [Coordinate Book](home)
+
+## [Keybinds](keybinds)
 
 ## Screens
  - [Create Screen](Create-Screen)
